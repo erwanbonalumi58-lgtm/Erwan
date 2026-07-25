@@ -1,0 +1,6 @@
+{
+  "name": "Doors 2D",
+  "description": "A 2D recreation of Roblox Doors with lobby and rooms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
